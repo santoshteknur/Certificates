@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/DCCFB7CE33A7B395?sharingId=7DF263706EAD318E">Azure Solutions Architect Expert</a> · <a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/BE7BFBD81C905B3E?sharingId=7DF263706EAD318E">SQL AI Developer Associate</a> · <a href="https://www.credly.com/badges/4e027a93-a7bc-450c-b7d2-9da530470cc9/linked_in_profile">Python Essentials 1</a></p>
 
-**14 records from [LinkedIn](https://www.linkedin.com/in/santosh-teknur/details/certifications/)** · 7 Microsoft certifications · 2 skill badges · 3 courses · 2 archived credentials
+**15 records from [LinkedIn](https://www.linkedin.com/in/santosh-teknur-386783167/details/certifications/)** · 8 Microsoft certifications · 2 skill badges · 3 courses · 2 archived credentials
 
 Select a credential to open its issuer record or the linked certificate copy. [Jump to additional files](#additional-files) · [Explore my projects](https://github.com/santoshteknur)
 
@@ -18,6 +18,7 @@ Each title opens Microsoft Learn for the current credential status. Dates below 
 
 | Certification | Earned | Expires |
 | --- | --- | --- |
+| [Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/en-in/users/santoshteknur-1590/credentials/cf467f4f0cf744e2) | 20 Dec 2026 | 21 Dec 2027 |
 | [SQL AI Developer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/BE7BFBD81C905B3E?sharingId=7DF263706EAD318E) | 7 Nov 2026 | 8 Nov 2027 |
 | [Azure AI Cloud Developer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/716415D3AA8BD455?sharingId=7DF263706EAD318E) | 13 Jul 2026 | 14 Jul 2027 |
 | [Fabric Analytics Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/1FF18570DEFD7FEC?sharingId=7DF263706EAD318E) | 12 Jul 2026 | 13 Jul 2027 |
@@ -72,4 +73,4 @@ These links organize earlier course records and supporting files by subject. Som
 
 [Accenture completion certificate](https://github.com/santoshteknur/Certificates/blob/main/Accenture_completion_certificate.pdf) · [English](https://github.com/santoshteknur/Certificates/blob/main/english%20udemy%20certificate.pdf) · [Digital Vidya](https://github.com/santoshteknur/My-Certificates/blob/master/certificates/digital%20vidya.png)
 
-[GitHub achievements](https://github.com/santoshteknur?tab=achievements) · [LinkedIn profile](https://www.linkedin.com/in/santosh-teknur/)
+[GitHub achievements](https://github.com/santoshteknur?tab=achievements) · [LinkedIn profile](https://www.linkedin.com/in/santosh-teknur-386783167/)
